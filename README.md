@@ -102,8 +102,15 @@ Normalized skeleton files maintain the same format but with standardized values 
 If you use this tool in your research, please cite:
 
 ```bibtex
-[Add citation information here]
-```
+@inproceedings{SISN2026,
+  author    = {Ragesh, M. and Arjun, K. C. and Niyantarana, T. and Inish, T. and
+               Lakshmi, M. Aiswarya and Ravi, Nagarathna and Rajalakshmi, E. and
+               Tikmani, Bandana Raj Nandini and Marndi, Ashapurna},
+  title     = {{SISN}: Signer-Invariant Skeletal Normalization for Sign Language Production},
+  booktitle = {Proceedings of the 2026 National Conference on Communications (NCC)},
+  year      = {2026},
+  address   = {Hyderabad, India}
+}```
 
 
 
